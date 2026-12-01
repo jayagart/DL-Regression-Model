@@ -7,7 +7,7 @@ To develop a neural network regression model for the given dataset.
 Regression problems involve predicting a continuous output variable based on input features. Traditional linear regression models often struggle with complex patterns in data. Neural networks, specifically feedforward neural networks, can capture these complex relationships by using multiple layers of neurons and activation functions. In this experiment, a neural network model is introduced with a single linear layer that learns the parameters weight and bias using gradient descent.
 
 ## Neural Network Model
-Include the neural network model diagram.
+<img width="910" height="962" alt="image" src="https://github.com/user-attachments/assets/b62e72cb-3b3c-41fa-a2d2-068ae870ec0c" />
 
 ## DESIGN STEPS
 ### STEP 1: Generate Dataset
